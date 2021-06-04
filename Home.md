@@ -328,16 +328,16 @@
       ]
    },
    {
-      "brand": "OnePlus",
-      "codename": "kebab",
-      "name": "OnePlus 8T",
+      "brand": "Samsung",
+      "codename": "a71",
+      "name": "Samsung a71",
       "supported_versions": [
          {
-            "maintainer_name": "APOPHIS9283",
-            "maintainer_url": "https://forum.xda-developers.com/m/apophis9283.4392154/",
+            "maintainer_name": "Geekmaster21",
+            "maintainer_url": "https://forum.xda-developers.com/m/geekmaster21/",
             "version_code": "eleven",
             "version_name": "Eleven",
-            "xda_thread": "https://forum.xda-developers.com/t/rom-11-official-oneplus-8t-evolution-x-aosp-03-26-2021.4209985/"
+            "xda_thread": "https://forum.xda-developers.com/"
          }
       ]
    },
